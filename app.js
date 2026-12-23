@@ -26,7 +26,7 @@ connectDB();
 
 app.use("/api/product" , productRouter )
 app.use("/api/user" , userRouter )
-app.use("/api/category" , categoryRouter )
+app.use("/api/" , categoryRouter )
 app.use("/api/reviews" , reviewRouter )
 
 
